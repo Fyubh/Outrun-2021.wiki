@@ -1,1 +1,1 @@
-Welcome to the Magadan2077 wiki!
+# Welcome to the Magadan2077 wiki!
